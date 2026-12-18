@@ -1,0 +1,913 @@
+<!DOCTYPE html><html lang="tr"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily Essentials — Doğal Kilo Aldırma Takviyeleri</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{'gold-accent':'#C29B52','sage-soft':'#91B39A','terracotta-accent':'#B87A68','charcoal-accent':'#3F4648','primary':'#365641','on-primary':'#FFFFFF','primary-container':'#4E6E58','secondary':'#795916','surface':'#FFFFFF','surface-low':'#F7F3EB','surface-container':'#F1EDE6','surface-high':'#ECE8E0','on-surface':'#1C1C17','on-surface-variant':'#424843','outline':'#727972','outline-variant':'#C2C8C1','inverse-surface':'#1A1D1A','inverse-on-surface':'#F4F0E8'},fontFamily:{'display':['"Plus Jakarta Sans"','sans-serif'],'body':['"Instrument Sans"','sans-serif'],'mono':['"Spline Sans Mono"','monospace']},borderRadius:{'sm':'8px','DEFAULT':'12px','md':'16px','lg':'20px','xl':'24px'}}}};
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Instrument+Sans:wght@400;500;600&family=Spline+Sans+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+.material-symbols-outlined{display:inline-block;width:1em;height:1em;line-height:1!important;overflow:hidden;white-space:nowrap;direction:ltr;vertical-align:middle}
+html{scroll-behavior:smooth}
+
+/* Scroll progress bar */
+#scroll-progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#365641,#91B39A,#C29B52);z-index:9999;transition:width 50ms linear;width:0}
+
+/* Card lift */
+.card-lift{transition:transform 280ms cubic-bezier(0.2,0,0,1),box-shadow 280ms cubic-bezier(0.2,0,0,1)}
+.card-lift:hover{transform:translateY(-8px);box-shadow:0 20px 50px -12px rgba(54,86,65,0.18)}
+
+/* Button */
+.btn-primary{transition:all 200ms ease-out;position:relative;overflow:hidden}
+.btn-primary:hover{background-color:#4E6E58;transform:translateY(-1px);box-shadow:0 8px 24px -6px rgba(54,86,65,0.35)}
+.btn-primary:active{transform:translateY(0);box-shadow:none}
+
+/* Image zoom */
+.img-zoom{overflow:hidden}
+.img-zoom img{transition:transform 500ms cubic-bezier(0.2,0,0,1)}
+.img-zoom:hover img{transform:scale(1.06)}
+
+/* Scroll reveal */
+.reveal{opacity:0;transform:translateY(30px);transition:opacity 600ms ease-out,transform 600ms ease-out}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.reveal-delay-1{transition-delay:100ms}
+.reveal-delay-2{transition-delay:200ms}
+.reveal-delay-3{transition-delay:300ms}
+
+/* Marquee */
+@keyframes marquee{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.marquee-track{animation:marquee 30s linear infinite}
+.marquee-track:hover{animation-play-state:paused}
+
+/* Floating blobs */
+@keyframes float1{0%,100%{transform:translate(0,0) scale(1)}33%{transform:translate(30px,-20px) scale(1.05)}66%{transform:translate(-15px,15px) scale(0.95)}}
+@keyframes float2{0%,100%{transform:translate(0,0) scale(1)}33%{transform:translate(-25px,20px) scale(0.95)}66%{transform:translate(20px,-10px) scale(1.05)}}
+.blob-1{animation:float1 8s ease-in-out infinite}
+.blob-2{animation:float2 10s ease-in-out infinite}
+
+/* Gradient text */
+.gradient-text{background:linear-gradient(135deg,#365641 0%,#4E6E58 40%,#C29B52 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+
+/* Glowing badge */
+.glow-badge{box-shadow:0 0 0 0 rgba(54,86,65,0.3);animation:glow-pulse 2s ease-in-out infinite}
+@keyframes glow-pulse{0%,100%{box-shadow:0 0 0 0 rgba(54,86,65,0.3)}50%{box-shadow:0 0 0 8px rgba(54,86,65,0)}}
+
+/* Stat counter */
+@keyframes count-up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+
+/* Decorative line */
+.deco-line{width:60px;height:3px;border-radius:2px;background:linear-gradient(90deg,#365641,#91B39A)}
+
+/* Product card gradient border on hover */
+.card-gradient{position:relative;background:#fff;border-radius:24px}
+.card-gradient::before{content:'';position:absolute;inset:-1px;border-radius:25px;background:linear-gradient(135deg,#C2C8C1,#C2C8C1);transition:background 300ms ease;z-index:-1}
+.card-gradient:hover::before{background:linear-gradient(135deg,#365641,#91B39A,#C29B52)}
+
+/* Dot pattern */
+.dot-pattern{background-image:radial-gradient(circle,#C2C8C1 1px,transparent 1px);background-size:24px 24px}
+
+/* Section divider */
+.section-wave{position:relative}
+.section-wave::after{content:'';position:absolute;bottom:-1px;left:0;right:0;height:60px;background:url("data:image/svg+xml,%3Csvg viewBox='0 0 1440 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0,30 C360,60 720,0 1080,30 C1260,45 1380,30 1440,30 L1440,60 L0,60 Z' fill='%23F7F3EB'/%3E%3C/svg%3E") no-repeat center/cover}
+</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+
+<!-- Scroll Progress -->
+<div id="scroll-progress"></div>
+
+<!-- HEADER -->
+<header class="sticky top-0 z-40 bg-surface/80 backdrop-blur-xl border-b border-outline-variant/50" style="backdrop-filter:blur(20px) saturate(1.2)">
+  <div class="max-w-[1440px] mx-auto px-6 lg:px-20 h-20 flex items-center justify-between">
+    <a href="#" class="flex items-center gap-2.5 group">
+      <span class="w-3.5 h-3.5 rounded-full bg-primary group-hover:scale-110 transition-transform"></span>
+      <span class="font-display text-[15px] font-bold tracking-[0.15em] uppercase">Daily Essentials</span>
+    </a>
+    <nav class="hidden md:flex items-center gap-8">
+      <a href="#urunler" class="relative text-[13px] font-semibold text-on-surface-variant hover:text-primary transition-colors after:content-[''] after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[2px] after:bg-primary after:transition-all hover:after:w-full">Formüller</a>
+      <a href="#faydalar" class="relative text-[13px] font-semibold text-on-surface-variant hover:text-primary transition-colors after:content-[''] after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[2px] after:bg-primary after:transition-all hover:after:w-full">Faydalar</a>
+      <a href="#icerikler" class="relative text-[13px] font-semibold text-on-surface-variant hover:text-primary transition-colors after:content-[''] after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[2px] after:bg-primary after:transition-all hover:after:w-full">İçerikler</a>
+      <a href="#yorumlar" class="relative text-[13px] font-semibold text-on-surface-variant hover:text-primary transition-colors after:content-[''] after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[2px] after:bg-primary after:transition-all hover:after:w-full">Yorumlar</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <button onclick="toggleCart(true)" class="inline-flex items-center gap-1.5 rounded-full bg-surface-low/80 border border-outline-variant px-4 py-2 text-[13px] font-semibold hover:bg-surface-container hover:border-primary/30 transition-all">
+        <span class="material-symbols-outlined text-lg">shopping_bag</span>
+        Sepet (<span id="bag-count">0</span>)
+      </button>
+      <a href="#urunler" class="hidden sm:inline-flex items-center justify-center rounded-full bg-primary text-on-primary px-6 py-2.5 text-[13px] font-semibold btn-primary">
+        Formülleri İncele
+      </a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ANNOUNCEMENT BAR (marquee) -->
+<div class="bg-inverse-surface text-inverse-on-surface py-2.5 overflow-hidden">
+  <div class="marquee-track flex items-center gap-12 whitespace-nowrap" style="width:max-content">
+    <span class="text-xs font-semibold tracking-wider flex items-center gap-2"><span class="material-symbols-outlined text-sage-soft text-sm">local_shipping</span> 500 TL ÜZERİ ÜCRETSİZ KARGO</span>
+    <span class="text-xs text-outline">·</span>
+    <span class="text-xs font-semibold tracking-wider flex items-center gap-2"><span class="material-symbols-outlined text-gold-accent text-sm">verified</span> GMP SERTİFİKALI ÜRETİM</span>
+    <span class="text-xs text-outline">·</span>
+    <span class="text-xs font-semibold tracking-wider flex items-center gap-2"><span class="material-symbols-outlined text-sage-soft text-sm">eco</span> %100 DOĞAL İÇERİK</span>
+    <span class="text-xs text-outline">·</span>
+    <span class="text-xs font-semibold tracking-wider flex items-center gap-2"><span class="material-symbols-outlined text-gold-accent text-sm">assignment_return</span> 30 GÜN İADE GARANTİSİ</span>
+    <span class="text-xs text-outline">·</span>
+    <span class="text-xs font-semibold tracking-wider flex items-center gap-2"><span class="material-symbols-outlined text-sage-soft text-sm">local_shipping</span> 500 TL ÜZERİ ÜCRETSİZ KARGO</span>
+    <span class="text-xs text-outline">·</span>
+    <span class="text-xs font-semibold tracking-wider flex items-center gap-2"><span class="material-symbols-outlined text-gold-accent text-sm">verified</span> GMP SERTİFİKALI ÜRETİM</span>
+    <span class="text-xs text-outline">·</span>
+    <span class="text-xs font-semibold tracking-wider flex items-center gap-2"><span class="material-symbols-outlined text-sage-soft text-sm">eco</span> %100 DOĞAL İÇERİK</span>
+    <span class="text-xs text-outline">·</span>
+    <span class="text-xs font-semibold tracking-wider flex items-center gap-2"><span class="material-symbols-outlined text-gold-accent text-sm">assignment_return</span> 30 GÜN İADE GARANTİSİ</span>
+    <span class="text-xs text-outline">·</span>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="relative bg-surface pt-20 pb-28 overflow-hidden section-wave">
+  <!-- Decorative blobs -->
+  <div class="absolute top-20 right-[10%] w-[400px] h-[400px] rounded-full bg-sage-soft/8 blur-3xl blob-1 pointer-events-none"></div>
+  <div class="absolute bottom-10 left-[5%] w-[300px] h-[300px] rounded-full bg-gold-accent/6 blur-3xl blob-2 pointer-events-none"></div>
+  <!-- Dot pattern -->
+  <div class="absolute inset-0 dot-pattern opacity-30 pointer-events-none"></div>
+
+  <div class="relative max-w-[1440px] mx-auto px-6 lg:px-20">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      <div class="flex flex-col items-start gap-6 reveal">
+        <div class="inline-flex items-center gap-2 rounded-full bg-surface-low/80 backdrop-blur border border-outline-variant px-4 py-1.5 glow-badge">
+          <span class="material-symbols-outlined text-gold-accent text-lg" style="font-variation-settings:'FILL' 1">star</span>
+          <span class="text-xs font-semibold uppercase text-secondary tracking-wider">4.9 Puan · 2.400+ Günlük Kullanıcı</span>
+        </div>
+        <h1 class="font-display text-[36px] lg:text-[60px] font-extrabold leading-[1.08] text-on-surface" style="letter-spacing:-2px">
+          Temiz ve doğal<br>formüllerle<br><span class="gradient-text">sağlıklı kilo alın.</span>
+        </h1>
+        <p class="text-[17px] leading-[1.7] text-on-surface-variant max-w-[480px]">
+          Bitkisel içeriklerle desteklenen, günlük kullanıma uygun kilo aldırma takviyeleri. Şişkinlik yapmadan, sindirimi destekleyerek sağlıklı kilo almanızı sağlar.
+        </p>
+        <div class="flex items-center gap-4 pt-2">
+          <a href="#urunler" class="inline-flex items-center justify-center gap-2 rounded-full bg-primary text-on-primary px-8 py-4 text-sm font-semibold btn-primary shadow-lg shadow-primary/20">
+            <span class="material-symbols-outlined text-lg">arrow_forward</span> Formülleri İncele
+          </a>
+          <a href="#icerikler" class="inline-flex items-center justify-center rounded-full border-2 border-outline-variant px-8 py-[14px] text-sm font-semibold text-on-surface hover:bg-surface-low hover:border-primary/40 transition-all">
+            İçerikleri Gör
+          </a>
+        </div>
+        <!-- Mini stats -->
+        <div class="flex items-center gap-8 pt-6 mt-2 border-t border-outline-variant/60">
+          <div><p class="font-display text-2xl font-bold text-primary">2.4K+</p><p class="text-xs text-on-surface-variant mt-0.5">Aktif Kullanıcı</p></div>
+          <div class="w-px h-10 bg-outline-variant"></div>
+          <div><p class="font-display text-2xl font-bold text-primary">%97</p><p class="text-xs text-on-surface-variant mt-0.5">Memnuniyet</p></div>
+          <div class="w-px h-10 bg-outline-variant"></div>
+          <div><p class="font-display text-2xl font-bold text-primary">4.9</p><p class="text-xs text-on-surface-variant mt-0.5">Ortalama Puan</p></div>
+        </div>
+      </div>
+      <div class="relative flex justify-center reveal reveal-delay-2">
+        <div class="relative">
+          <img src="images/hero-banner.jpg" alt="Daily Essentials" class="w-full max-w-[560px] rounded-3xl shadow-2xl shadow-primary/10 object-cover" style="aspect-ratio:4/3">
+          <!-- Floating product badge -->
+          <div class="absolute -bottom-5 -left-5 bg-surface rounded-2xl shadow-xl border border-outline-variant/60 p-4 flex items-center gap-3 backdrop-blur" style="animation:float1 6s ease-in-out infinite">
+            <img src="images/product-sage.jpg" alt="" class="w-12 h-12 rounded-xl object-contain bg-surface-low">
+            <div>
+              <p class="text-xs font-semibold">En Çok Satan</p>
+              <p class="text-[11px] text-on-surface-variant">Botanical Mass</p>
+            </div>
+          </div>
+          <!-- Floating rating badge -->
+          <div class="absolute -top-3 -right-3 bg-surface rounded-xl shadow-xl border border-outline-variant/60 px-4 py-3 flex items-center gap-2 backdrop-blur" style="animation:float2 7s ease-in-out infinite">
+            <span class="material-symbols-outlined text-gold-accent text-xl" style="font-variation-settings:'FILL' 1">star</span>
+            <div>
+              <p class="text-sm font-bold">4.9/5</p>
+              <p class="text-[10px] text-on-surface-variant">128 Yorum</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BADGES -->
+<section class="bg-surface-low py-8 border-b border-outline-variant/50">
+  <div class="max-w-[1440px] mx-auto px-6 lg:px-20">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 reveal">
+      <div class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-xl bg-primary/8 flex items-center justify-center group-hover:bg-primary/15 transition-colors"><span class="material-symbols-outlined text-primary text-xl">verified</span></div>
+        <div><p class="text-sm font-semibold">GMP Sertifikalı</p><p class="text-[11px] text-on-surface-variant">Uluslararası standart</p></div>
+      </div>
+      <div class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-xl bg-primary/8 flex items-center justify-center group-hover:bg-primary/15 transition-colors"><span class="material-symbols-outlined text-primary text-xl">local_shipping</span></div>
+        <div><p class="text-sm font-semibold">Ücretsiz Kargo</p><p class="text-[11px] text-on-surface-variant">500 TL üzeri siparişlerde</p></div>
+      </div>
+      <div class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-xl bg-primary/8 flex items-center justify-center group-hover:bg-primary/15 transition-colors"><span class="material-symbols-outlined text-primary text-xl">eco</span></div>
+        <div><p class="text-sm font-semibold">%100 Doğal</p><p class="text-[11px] text-on-surface-variant">Bitkisel içerikler</p></div>
+      </div>
+      <div class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-xl bg-primary/8 flex items-center justify-center group-hover:bg-primary/15 transition-colors"><span class="material-symbols-outlined text-primary text-xl">assignment_return</span></div>
+        <div><p class="text-sm font-semibold">Kolay İade</p><p class="text-[11px] text-on-surface-variant">30 gün garanti</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="urunler" class="bg-surface py-28 relative overflow-hidden">
+  <div class="absolute top-0 left-[20%] w-[500px] h-[500px] rounded-full bg-sage-soft/5 blur-3xl pointer-events-none"></div>
+  <div class="max-w-[1440px] mx-auto px-6 lg:px-20 relative">
+    <div class="text-center mb-16 reveal">
+      <div class="deco-line mx-auto mb-5"></div>
+      <p class="text-xs font-semibold uppercase tracking-[4px] text-primary mb-3">FORMÜLLER</p>
+      <h2 class="font-display text-[28px] lg:text-[42px] font-bold tracking-tight">İhtiyacına uygun formülü seç</h2>
+      <p class="text-[17px] text-on-surface-variant mt-4 max-w-xl mx-auto leading-relaxed">Her biri farklı ihtiyaçlara yönelik, bitkisel içeriklerle desteklenmiş 4 özel formül.</p>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-7">
+
+      <div class="card-gradient card-lift overflow-hidden cursor-pointer reveal reveal-delay-0">
+        <div class="bg-surface rounded-[23px] overflow-hidden">
+          <a href="urun-detay.html" class="bg-surface-low p-8 flex justify-center img-zoom block"><img src="images/product-sage.jpg" alt="Botanical Mass" class="h-56 object-contain drop-shadow-lg"></a>
+          <div class="p-6 flex flex-col gap-2.5">
+            <div class="flex items-center gap-1.5">
+              <span class="material-symbols-outlined text-gold-accent text-sm" style="font-variation-settings:'FILL' 1">star</span>
+              <span class="text-xs font-bold">4.9</span>
+              <span class="text-[11px] text-on-surface-variant">(128 yorum)</span>
+            </div>
+            <a href="urun-detay.html" class="font-display text-[17px] font-bold hover:text-primary transition-colors">Botanical Mass</a>
+            <p class="text-[13px] text-on-surface-variant leading-relaxed">Günlük kilo alma desteği. Bitkisel formül, sindirim dostu.</p>
+            <div class="flex items-center justify-between pt-3 mt-1 border-t border-outline-variant/50">
+              <span class="font-display text-xl font-bold">₺849</span>
+              <button onclick="event.stopPropagation();addToCart('sage')" class="inline-flex items-center gap-1 rounded-full bg-primary text-on-primary px-4 py-2 text-xs font-semibold btn-primary">
+                <span class="material-symbols-outlined text-sm">add_shopping_cart</span> Sepete Ekle
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card-gradient card-lift overflow-hidden cursor-pointer reveal reveal-delay-1">
+        <div class="bg-surface rounded-[23px] overflow-hidden">
+          <a href="urun-detay.html" class="bg-surface-low p-8 flex justify-center img-zoom block"><img src="images/product-gold.jpg" alt="Golden Energy" class="h-56 object-contain drop-shadow-lg"></a>
+          <div class="p-6 flex flex-col gap-2.5">
+            <div class="flex items-center gap-1.5">
+              <span class="material-symbols-outlined text-gold-accent text-sm" style="font-variation-settings:'FILL' 1">star</span>
+              <span class="text-xs font-bold">4.8</span>
+              <span class="text-[11px] text-on-surface-variant">(96 yorum)</span>
+            </div>
+            <a href="urun-detay.html" class="font-display text-[17px] font-bold hover:text-primary transition-colors">Golden Energy</a>
+            <p class="text-[13px] text-on-surface-variant leading-relaxed">Sabah formülü. Enerji ve kilo desteği bir arada.</p>
+            <div class="flex items-center justify-between pt-3 mt-1 border-t border-outline-variant/50">
+              <span class="font-display text-xl font-bold">₺899</span>
+              <button onclick="event.stopPropagation();addToCart('gold')" class="inline-flex items-center gap-1 rounded-full bg-primary text-on-primary px-4 py-2 text-xs font-semibold btn-primary">
+                <span class="material-symbols-outlined text-sm">add_shopping_cart</span> Sepete Ekle
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card-gradient card-lift overflow-hidden cursor-pointer reveal reveal-delay-2">
+        <div class="bg-surface rounded-[23px] overflow-hidden">
+          <a href="urun-detay.html" class="bg-surface-low p-8 flex justify-center img-zoom block"><img src="images/product-terracotta.jpg" alt="Active Recovery" class="h-56 object-contain drop-shadow-lg"></a>
+          <div class="p-6 flex flex-col gap-2.5">
+            <div class="flex items-center gap-1.5">
+              <span class="material-symbols-outlined text-gold-accent text-sm" style="font-variation-settings:'FILL' 1">star</span>
+              <span class="text-xs font-bold">4.7</span>
+              <span class="text-[11px] text-on-surface-variant">(82 yorum)</span>
+            </div>
+            <a href="urun-detay.html" class="font-display text-[17px] font-bold hover:text-primary transition-colors">Active Recovery</a>
+            <p class="text-[13px] text-on-surface-variant leading-relaxed">Antrenman sonrası toparlanma ve kas gelişimi desteği.</p>
+            <div class="flex items-center justify-between pt-3 mt-1 border-t border-outline-variant/50">
+              <span class="font-display text-xl font-bold">₺949</span>
+              <button onclick="event.stopPropagation();addToCart('terracotta')" class="inline-flex items-center gap-1 rounded-full bg-primary text-on-primary px-4 py-2 text-xs font-semibold btn-primary">
+                <span class="material-symbols-outlined text-sm">add_shopping_cart</span> Sepete Ekle
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card-gradient card-lift overflow-hidden cursor-pointer reveal reveal-delay-3">
+        <div class="bg-surface rounded-[23px] overflow-hidden">
+          <a href="urun-detay.html" class="bg-surface-low p-8 flex justify-center img-zoom block"><img src="images/product-charcoal.jpg" alt="Night Restore" class="h-56 object-contain drop-shadow-lg"></a>
+          <div class="p-6 flex flex-col gap-2.5">
+            <div class="flex items-center gap-1.5">
+              <span class="material-symbols-outlined text-gold-accent text-sm" style="font-variation-settings:'FILL' 1">star</span>
+              <span class="text-xs font-bold">4.9</span>
+              <span class="text-[11px] text-on-surface-variant">(114 yorum)</span>
+            </div>
+            <a href="urun-detay.html" class="font-display text-[17px] font-bold hover:text-primary transition-colors">Night Restore</a>
+            <p class="text-[13px] text-on-surface-variant leading-relaxed">Gece formülü. Uyku sırasında kilo alma ve yenilenme.</p>
+            <div class="flex items-center justify-between pt-3 mt-1 border-t border-outline-variant/50">
+              <span class="font-display text-xl font-bold">₺899</span>
+              <button onclick="event.stopPropagation();addToCart('charcoal')" class="inline-flex items-center gap-1 rounded-full bg-primary text-on-primary px-4 py-2 text-xs font-semibold btn-primary">
+                <span class="material-symbols-outlined text-sm">add_shopping_cart</span> Sepete Ekle
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- BENEFITS -->
+<section id="faydalar" class="bg-surface-low py-28 relative">
+  <div class="absolute inset-0 dot-pattern opacity-20 pointer-events-none"></div>
+  <div class="max-w-[1440px] mx-auto px-6 lg:px-20 relative">
+    <div class="text-center mb-16 reveal">
+      <div class="deco-line mx-auto mb-5"></div>
+      <p class="text-xs font-semibold uppercase tracking-[4px] text-primary mb-3">FAYDALAR</p>
+      <h2 class="font-display text-[28px] lg:text-[42px] font-bold tracking-tight">Neden Daily Essentials?</h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+      <!-- Card 1 -->
+      <div class="group card-lift reveal reveal-delay-0 rounded-3xl overflow-hidden relative bg-surface shadow-lg border border-outline-variant/40">
+        <div class="relative h-56 overflow-hidden">
+          <img src="images/lifestyle-gym.jpg" alt="Sağlıklı kilo" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+          <div class="absolute bottom-4 left-5 right-5">
+            <div class="inline-flex items-center gap-1.5 bg-white/15 backdrop-blur-md rounded-full px-3 py-1 mb-2">
+              <span class="material-symbols-outlined text-white text-sm">fitness_center</span>
+              <span class="text-[11px] font-semibold text-white/90 uppercase tracking-wider">Kilo Desteği</span>
+            </div>
+          </div>
+        </div>
+        <div class="p-6">
+          <h3 class="font-display text-lg font-bold mb-2.5">Sağlıklı Kilo Artışı</h3>
+          <p class="text-[14px] text-on-surface-variant leading-[1.7]">Kaliteli kalori ve bitkisel desteklerle şişkinlik yapmadan, sürdürülebilir kilo almanızı sağlar.</p>
+          <div class="flex items-center gap-2 mt-4 pt-4 border-t border-outline-variant/40">
+            <span class="material-symbols-outlined text-primary text-base">check_circle</span>
+            <span class="text-xs font-semibold text-primary">Klinik olarak test edilmiş</span>
+          </div>
+        </div>
+      </div>
+      <!-- Card 2 -->
+      <div class="group card-lift reveal reveal-delay-1 rounded-3xl overflow-hidden relative bg-surface shadow-lg border border-outline-variant/40">
+        <div class="relative h-56 overflow-hidden">
+          <img src="images/lifestyle-breakfast.jpg" alt="Sindirim" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+          <div class="absolute bottom-4 left-5 right-5">
+            <div class="inline-flex items-center gap-1.5 bg-white/15 backdrop-blur-md rounded-full px-3 py-1 mb-2">
+              <span class="material-symbols-outlined text-white text-sm">spa</span>
+              <span class="text-[11px] font-semibold text-white/90 uppercase tracking-wider">Sindirim</span>
+            </div>
+          </div>
+        </div>
+        <div class="p-6">
+          <h3 class="font-display text-lg font-bold mb-2.5">Sindirimi Destekler</h3>
+          <p class="text-[14px] text-on-surface-variant leading-[1.7]">Sindirim enzimleri ve probiyotiklerle zenginleştirilmiş formülümüz, besinlerin emilimini artırır.</p>
+          <div class="flex items-center gap-2 mt-4 pt-4 border-t border-outline-variant/40">
+            <span class="material-symbols-outlined text-primary text-base">check_circle</span>
+            <span class="text-xs font-semibold text-primary">Şişkinlik yapmaz</span>
+          </div>
+        </div>
+      </div>
+      <!-- Card 3 -->
+      <div class="group card-lift reveal reveal-delay-2 rounded-3xl overflow-hidden relative bg-surface shadow-lg border border-outline-variant/40">
+        <div class="relative h-56 overflow-hidden">
+          <img src="images/botanicals.jpg" alt="Doğal" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+          <div class="absolute bottom-4 left-5 right-5">
+            <div class="inline-flex items-center gap-1.5 bg-white/15 backdrop-blur-md rounded-full px-3 py-1 mb-2">
+              <span class="material-symbols-outlined text-white text-sm">eco</span>
+              <span class="text-[11px] font-semibold text-white/90 uppercase tracking-wider">Doğal</span>
+            </div>
+          </div>
+        </div>
+        <div class="p-6">
+          <h3 class="font-display text-lg font-bold mb-2.5">%100 Doğal İçerik</h3>
+          <p class="text-[14px] text-on-surface-variant leading-[1.7]">Yapay tatlandırıcı veya dolgu maddesi içermez. Ashwagandha, çemen otu ve filizlenmiş yulaf.</p>
+          <div class="flex items-center gap-2 mt-4 pt-4 border-t border-outline-variant/40">
+            <span class="material-symbols-outlined text-primary text-base">check_circle</span>
+            <span class="text-xs font-semibold text-primary">GMP sertifikalı üretim</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LIFESTYLE BANNER -->
+<section class="relative h-[520px] overflow-hidden group">
+  <img src="images/lifestyle-morning.jpg" alt="Günlük rutin" class="absolute inset-0 w-full h-full object-cover transition-transform duration-[8000ms] group-hover:scale-105">
+  <div class="absolute inset-0 bg-gradient-to-r from-black/70 via-black/40 to-transparent"></div>
+  <div class="relative z-10 max-w-[1440px] mx-auto px-6 lg:px-20 h-full flex items-center">
+    <div class="max-w-lg text-white reveal">
+      <div class="deco-line mb-6" style="background:linear-gradient(90deg,#91B39A,#C29B52)"></div>
+      <h2 class="font-display text-[30px] lg:text-[44px] font-bold leading-[1.1] mb-5" style="letter-spacing:-1px">Sabah rutininizin doğal bir parçası olsun</h2>
+      <p class="text-[16px] leading-[1.7] opacity-85 mb-7">Her gün bir kapsül ile sağlıklı kilo alma hedefinize bir adım daha yaklaşın.</p>
+      <a href="#urunler" class="inline-flex items-center gap-2.5 rounded-full bg-white text-on-surface px-7 py-3.5 text-sm font-semibold hover:bg-surface-low transition-all shadow-lg hover:shadow-xl hover:-translate-y-0.5">
+        <span class="material-symbols-outlined text-primary text-lg">arrow_forward</span> Hemen Başlayın
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- INGREDIENTS -->
+<section id="icerikler" class="bg-surface py-28 relative overflow-hidden">
+  <div class="absolute top-20 left-[5%] w-[500px] h-[500px] rounded-full bg-sage-soft/6 blur-3xl pointer-events-none"></div>
+  <div class="absolute bottom-0 right-[10%] w-[400px] h-[400px] rounded-full bg-gold-accent/5 blur-3xl pointer-events-none"></div>
+  <div class="max-w-[1440px] mx-auto px-6 lg:px-20 relative">
+    <div class="text-center mb-16 reveal">
+      <div class="deco-line mx-auto mb-5"></div>
+      <p class="text-xs font-semibold uppercase tracking-[4px] text-primary mb-3">İÇERİKLER</p>
+      <h2 class="font-display text-[28px] lg:text-[42px] font-bold tracking-tight">Doğanın gücüyle formüle edildi</h2>
+      <p class="text-[17px] text-on-surface-variant mt-4 max-w-xl mx-auto leading-relaxed">Her kapsülde yalnızca araştırmalarla desteklenmiş, bitkisel kaynaklı aktif bileşenler.</p>
+    </div>
+
+    <!-- Big ingredient cards grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+      <!-- Ashwagandha - Featured large card -->
+      <div class="group relative rounded-3xl overflow-hidden h-[380px] card-lift reveal reveal-delay-0 shadow-xl cursor-default">
+        <img src="images/botanicals.jpg" alt="KSM-66 Ashwagandha" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-black/5"></div>
+        <div class="absolute bottom-0 left-0 right-0 p-7 text-white">
+          <div class="flex items-center gap-2 mb-3">
+            <div class="w-10 h-10 rounded-xl bg-white/15 backdrop-blur-md flex items-center justify-center"><span class="material-symbols-outlined text-white text-xl">psychiatry</span></div>
+            <span class="font-mono text-[11px] text-white/60 uppercase tracking-widest">600 MG / DOZ</span>
+          </div>
+          <h3 class="font-display text-2xl font-bold mb-2">KSM-66 Ashwagandha</h3>
+          <p class="text-sm text-white/75 leading-relaxed max-w-sm">Adaptojenik bitki. Stres kaynaklı iştah kaybını düzenler, uyku kalitesini artırır. Klinik olarak test edilmiş altın standart doz.</p>
+          <div class="flex items-center gap-4 mt-4">
+            <div class="flex items-center gap-1.5 bg-white/10 backdrop-blur-sm rounded-full px-3 py-1"><span class="material-symbols-outlined text-sage-soft text-sm">science</span><span class="text-[11px] font-semibold text-white/80">Klinik Kanıtlı</span></div>
+            <div class="flex items-center gap-1.5 bg-white/10 backdrop-blur-sm rounded-full px-3 py-1"><span class="material-symbols-outlined text-gold-accent text-sm">verified</span><span class="text-[11px] font-semibold text-white/80">Patentli Ekstre</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Oat - medium card -->
+      <div class="group relative rounded-3xl overflow-hidden h-[380px] card-lift reveal reveal-delay-1 shadow-xl cursor-default">
+        <img src="images/ingredients.jpg" alt="Filizlenmiş Yulaf" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-black/5"></div>
+        <div class="absolute bottom-0 left-0 right-0 p-7 text-white">
+          <div class="flex items-center gap-2 mb-3">
+            <div class="w-10 h-10 rounded-xl bg-white/15 backdrop-blur-md flex items-center justify-center"><span class="material-symbols-outlined text-white text-xl">grain</span></div>
+            <span class="font-mono text-[11px] text-white/60 uppercase tracking-widest">400 MG / DOZ</span>
+          </div>
+          <h3 class="font-display text-2xl font-bold mb-2">Filizlenmiş Yulaf</h3>
+          <p class="text-sm text-white/75 leading-relaxed max-w-sm">Yavaş salınımlı karbonhidrat kaynağı. Kan şekerini dengeler, uzun süreli enerji sağlar. Lif içeriği sindirime destek olur.</p>
+          <div class="flex items-center gap-4 mt-4">
+            <div class="flex items-center gap-1.5 bg-white/10 backdrop-blur-sm rounded-full px-3 py-1"><span class="material-symbols-outlined text-sage-soft text-sm">bolt</span><span class="text-[11px] font-semibold text-white/80">Uzun Süreli Enerji</span></div>
+            <div class="flex items-center gap-1.5 bg-white/10 backdrop-blur-sm rounded-full px-3 py-1"><span class="material-symbols-outlined text-gold-accent text-sm">eco</span><span class="text-[11px] font-semibold text-white/80">Organik</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <!-- Fenugreek -->
+      <div class="group relative rounded-3xl overflow-hidden h-[300px] card-lift reveal reveal-delay-1 shadow-xl cursor-default">
+        <img src="images/lifestyle-cafe.jpg" alt="Çemen Otu" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-black/10"></div>
+        <div class="absolute bottom-0 left-0 right-0 p-6 text-white">
+          <div class="flex items-center gap-2 mb-2.5">
+            <div class="w-9 h-9 rounded-lg bg-white/15 backdrop-blur-md flex items-center justify-center"><span class="material-symbols-outlined text-white text-lg">local_florist</span></div>
+            <span class="font-mono text-[10px] text-white/50 uppercase tracking-widest">300 MG / DOZ</span>
+          </div>
+          <h3 class="font-display text-xl font-bold mb-1.5">Çemen Otu Tohumu</h3>
+          <p class="text-[13px] text-white/70 leading-relaxed">Geleneksel Ayurveda bileşeni. İştah açıcı ve sindirim destekleyici.</p>
+        </div>
+      </div>
+
+      <!-- Digestive Enzymes -->
+      <div class="group relative rounded-3xl overflow-hidden h-[300px] card-lift reveal reveal-delay-2 shadow-xl cursor-default">
+        <img src="images/lab-capsules.jpg" alt="Sindirim Enzimleri" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-black/10"></div>
+        <div class="absolute bottom-0 left-0 right-0 p-6 text-white">
+          <div class="flex items-center gap-2 mb-2.5">
+            <div class="w-9 h-9 rounded-lg bg-white/15 backdrop-blur-md flex items-center justify-center"><span class="material-symbols-outlined text-white text-lg">science</span></div>
+            <span class="font-mono text-[10px] text-white/50 uppercase tracking-widest">150 MG / DOZ</span>
+          </div>
+          <h3 class="font-display text-xl font-bold mb-1.5">Sindirim Enzimleri</h3>
+          <p class="text-[13px] text-white/70 leading-relaxed">Proteaz, lipaz ve amilaz. Besin emilimini artırır, şişkinliği önler.</p>
+        </div>
+      </div>
+
+      <!-- BioPerine / Summary Card -->
+      <div class="group rounded-3xl overflow-hidden h-[300px] card-lift reveal reveal-delay-3 shadow-xl cursor-default relative" style="background:linear-gradient(135deg,#365641 0%,#4E6E58 50%,#2D4A36 100%)">
+        <div class="absolute top-0 right-0 w-40 h-40 rounded-full bg-sage-soft/10 blur-2xl"></div>
+        <div class="absolute bottom-0 left-0 w-32 h-32 rounded-full bg-gold-accent/8 blur-2xl"></div>
+        <div class="relative h-full p-6 flex flex-col justify-between text-white">
+          <div>
+            <div class="flex items-center gap-2 mb-3">
+              <div class="w-9 h-9 rounded-lg bg-white/15 backdrop-blur-md flex items-center justify-center"><span class="material-symbols-outlined text-white text-lg">labs</span></div>
+              <span class="font-mono text-[10px] text-white/50 uppercase tracking-widest">FORMÜL ÖZETİ</span>
+            </div>
+            <h3 class="font-display text-xl font-bold mb-3">Toplam 6 Aktif Bileşen</h3>
+          </div>
+          <div class="space-y-2.5">
+            <div class="flex items-center justify-between bg-white/8 rounded-lg px-3 py-2"><span class="text-xs font-semibold">Ashwagandha KSM-66</span><span class="font-mono text-xs text-white/60">600 mg</span></div>
+            <div class="flex items-center justify-between bg-white/8 rounded-lg px-3 py-2"><span class="text-xs font-semibold">Filizlenmiş Yulaf</span><span class="font-mono text-xs text-white/60">400 mg</span></div>
+            <div class="flex items-center justify-between bg-white/8 rounded-lg px-3 py-2"><span class="text-xs font-semibold">Çemen Otu + Enzimler</span><span class="font-mono text-xs text-white/60">450 mg</span></div>
+            <div class="flex items-center justify-between bg-white/8 rounded-lg px-3 py-2"><span class="text-xs font-semibold">BioPerine + Zencefil</span><span class="font-mono text-xs text-white/60">110 mg</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="yorumlar" class="bg-surface-low py-28 relative overflow-hidden">
+  <div class="absolute inset-0 dot-pattern opacity-15 pointer-events-none"></div>
+  <div class="absolute top-10 right-[5%] w-[400px] h-[400px] rounded-full bg-gold-accent/5 blur-3xl pointer-events-none"></div>
+  <div class="max-w-[1440px] mx-auto px-6 lg:px-20 relative">
+    <!-- Header with stats -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 mb-14">
+      <div class="lg:col-span-5 reveal">
+        <div class="deco-line mb-5"></div>
+        <p class="text-xs font-semibold uppercase tracking-[4px] text-primary mb-3">YORUMLAR</p>
+        <h2 class="font-display text-[28px] lg:text-[42px] font-bold tracking-tight">Kullanıcılarımız ne diyor?</h2>
+        <p class="text-[16px] text-on-surface-variant mt-4 leading-relaxed">2.400'den fazla kişi Daily Essentials ile sağlıklı kilo alma hedefine ulaştı.</p>
+      </div>
+      <div class="lg:col-span-7 reveal reveal-delay-1">
+        <div class="bg-surface rounded-3xl border border-outline-variant/50 shadow-lg p-8 flex items-center gap-8">
+          <div class="text-center shrink-0">
+            <p class="font-display text-5xl font-extrabold gradient-text">4.9</p>
+            <div class="flex items-center gap-0.5 mt-2 justify-center">
+              <span class="material-symbols-outlined text-gold-accent text-lg" style="font-variation-settings:'FILL' 1">star</span>
+              <span class="material-symbols-outlined text-gold-accent text-lg" style="font-variation-settings:'FILL' 1">star</span>
+              <span class="material-symbols-outlined text-gold-accent text-lg" style="font-variation-settings:'FILL' 1">star</span>
+              <span class="material-symbols-outlined text-gold-accent text-lg" style="font-variation-settings:'FILL' 1">star</span>
+              <span class="material-symbols-outlined text-gold-accent text-lg" style="font-variation-settings:'FILL' 1">star</span>
+            </div>
+            <p class="text-xs text-on-surface-variant mt-1.5 font-semibold">420 Yorum</p>
+          </div>
+          <div class="flex-1 space-y-2">
+            <div class="flex items-center gap-2.5"><span class="text-xs font-semibold w-5">5</span><div class="flex-1 h-3 bg-surface-container rounded-full overflow-hidden"><div class="h-full bg-gradient-to-r from-primary to-sage-soft rounded-full" style="width:88%"></div></div><span class="text-xs text-on-surface-variant w-10 text-right font-mono">88%</span></div>
+            <div class="flex items-center gap-2.5"><span class="text-xs font-semibold w-5">4</span><div class="flex-1 h-3 bg-surface-container rounded-full overflow-hidden"><div class="h-full bg-gradient-to-r from-primary to-sage-soft rounded-full" style="width:9%"></div></div><span class="text-xs text-on-surface-variant w-10 text-right font-mono">9%</span></div>
+            <div class="flex items-center gap-2.5"><span class="text-xs font-semibold w-5">3</span><div class="flex-1 h-3 bg-surface-container rounded-full overflow-hidden"><div class="h-full bg-gradient-to-r from-primary to-sage-soft rounded-full" style="width:2%"></div></div><span class="text-xs text-on-surface-variant w-10 text-right font-mono">2%</span></div>
+            <div class="flex items-center gap-2.5"><span class="text-xs font-semibold w-5">2</span><div class="flex-1 h-3 bg-surface-container rounded-full overflow-hidden"><div class="h-full bg-primary/40 rounded-full" style="width:1%"></div></div><span class="text-xs text-on-surface-variant w-10 text-right font-mono">1%</span></div>
+          </div>
+          <div class="hidden md:flex flex-col items-center gap-2 shrink-0 pl-6 border-l border-outline-variant/50">
+            <div class="w-14 h-14 rounded-2xl bg-primary/8 flex items-center justify-center"><span class="material-symbols-outlined text-primary text-2xl">verified</span></div>
+            <p class="text-[11px] font-semibold text-center leading-tight">Onaylı<br>Alıcılar</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Review cards with product images -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+      <div class="bg-surface rounded-3xl overflow-hidden shadow-lg border border-outline-variant/40 card-lift reveal reveal-delay-0 group">
+        <div class="relative h-44 overflow-hidden">
+          <img src="images/lifestyle-morning.jpg" alt="" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+          <div class="absolute bottom-3 left-4 flex items-center gap-2">
+            <img src="images/product-sage.jpg" alt="Botanical Mass" class="w-10 h-10 rounded-lg object-contain bg-white/90 backdrop-blur p-1 shadow-md">
+            <span class="text-[11px] font-semibold text-white/90 bg-white/15 backdrop-blur-md rounded-full px-2.5 py-0.5">Botanical Mass</span>
+          </div>
+          <div class="absolute top-3 right-4 flex gap-0.5">
+            <span class="material-symbols-outlined text-gold-accent text-sm" style="font-variation-settings:'FILL' 1">star</span>
+            <span class="material-symbols-outlined text-gold-accent text-sm" style="font-variation-settings:'FILL' 1">star</span>
+            <span class="material-symbols-outlined text-gold-accent text-sm" style="font-variation-settings:'FILL' 1">star</span>
+            <span class="material-symbols-outlined text-gold-accent text-sm" style="font-variation-settings:'FILL' 1">star</span>
+            <span class="material-symbols-outlined text-gold-accent text-sm" style="font-variation-settings:'FILL' 1">star</span>
+          </div>
+        </div>
+        <div class="p-6">
+          <p class="text-[14px] text-on-surface-variant leading-[1.7] mb-5 italic">"İlk ayda 3 kilo aldım ve hiç şişkinlik yaşamadım. Sabah kahvaltıdan sonra alıyorum, sindirimim de çok düzeldi."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-full bg-gradient-to-br from-primary to-primary-container flex items-center justify-center shadow-md"><span class="text-xs font-bold text-on-primary">AK</span></div>
+            <div>
+              <p class="text-sm font-bold">Ahmet K.</p>
+              <div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-primary text-xs">verified</span><span class="text-[11px] text-on-surface-variant">Onaylı Alıcı · 3 ay önce</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-surface rounded-3xl overflow-hidden shadow-lg border border-outline-variant/40 card-lift reveal reveal-delay-1 group">
+        <div class="relative h-44 overflow-hidden">
+          <img src="images/lifestyle-gym.jpg" alt="" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+          <div class="absolute bottom-3 left-4 flex items-center gap-2">
+            <img src="images/product-terracotta.jpg" alt="Active Recovery" class="w-10 h-10 rounded-lg object-contain bg-white/90 backdrop-blur p-1 shadow-md">
+            <span class="text-[11px] font-semibold text-white/90 bg-white/15 backdrop-blur-md rounded-full px-2.5 py-0.5">Active Recovery</span>
+          </div>
+          <div class="absolute top-3 right-4 flex gap-0.5">
+            <span class="material-symbols-outlined text-gold-accent text-sm" style="font-variation-settings:'FILL' 1">star</span>
+            <span class="material-symbols-outlined text-gold-accent text-sm" style="font-variation-settings:'FILL' 1">star</span>
+            <span class="material-symbols-outlined text-gold-accent text-sm" style="font-variation-settings:'FILL' 1">star</span>
+            <span class="material-symbols-outlined text-gold-accent text-sm" style="font-variation-settings:'FILL' 1">star</span>
+            <span class="material-symbols-outlined text-gold-accent text-sm" style="font-variation-settings:'FILL' 1">star</span>
+          </div>
+        </div>
+        <div class="p-6">
+          <p class="text-[14px] text-on-surface-variant leading-[1.7] mb-5 italic">"Spor sonrası toparlanmam hızlandı. Active Recovery formülü tam benim için. 2 aydır düzenli kullanıyorum."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-full bg-gradient-to-br from-terracotta-accent to-gold-accent flex items-center justify-center shadow-md"><span class="text-xs font-bold text-white">SY</span></div>
+            <div>
+              <p class="text-sm font-bold">Selin Y.</p>
+              <div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-primary text-xs">verified</span><span class="text-[11px] text-on-surface-variant">Onaylı Alıcı · 2 ay önce</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-surface rounded-3xl overflow-hidden shadow-lg border border-outline-variant/40 card-lift reveal reveal-delay-2 group">
+        <div class="relative h-44 overflow-hidden">
+          <img src="images/lifestyle-man.jpg" alt="" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+          <div class="absolute bottom-3 left-4 flex items-center gap-2">
+            <img src="images/product-charcoal.jpg" alt="Night Restore" class="w-10 h-10 rounded-lg object-contain bg-white/90 backdrop-blur p-1 shadow-md">
+            <span class="text-[11px] font-semibold text-white/90 bg-white/15 backdrop-blur-md rounded-full px-2.5 py-0.5">Night Restore</span>
+          </div>
+          <div class="absolute top-3 right-4 flex gap-0.5">
+            <span class="material-symbols-outlined text-gold-accent text-sm" style="font-variation-settings:'FILL' 1">star</span>
+            <span class="material-symbols-outlined text-gold-accent text-sm" style="font-variation-settings:'FILL' 1">star</span>
+            <span class="material-symbols-outlined text-gold-accent text-sm" style="font-variation-settings:'FILL' 1">star</span>
+            <span class="material-symbols-outlined text-gold-accent text-sm" style="font-variation-settings:'FILL' 1">star</span>
+            <span class="material-symbols-outlined text-gold-accent text-sm" style="font-variation-settings:'FILL' 1">star</span>
+          </div>
+        </div>
+        <div class="p-6">
+          <p class="text-[14px] text-on-surface-variant leading-[1.7] mb-5 italic">"Night Restore ile uyku kalitem arttı, sabahları daha dinlenmiş uyanıyorum. Kilo almam da çok doğal bir şekilde oldu."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-11 h-11 rounded-full bg-gradient-to-br from-charcoal-accent to-on-surface flex items-center justify-center shadow-md"><span class="text-xs font-bold text-white">MD</span></div>
+            <div>
+              <p class="text-sm font-bold">Mehmet D.</p>
+              <div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-primary text-xs">verified</span><span class="text-[11px] text-on-surface-variant">Onaylı Alıcı · 1 ay önce</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LIFESTYLE GRID -->
+<section class="bg-surface py-28">
+  <div class="max-w-[1440px] mx-auto px-6 lg:px-20">
+    <div class="text-center mb-14 reveal">
+      <div class="deco-line mx-auto mb-5"></div>
+      <p class="text-xs font-semibold uppercase tracking-[4px] text-primary mb-3">YAŞAM TARZI</p>
+      <h2 class="font-display text-[28px] lg:text-[42px] font-bold tracking-tight">Her anınızda yanınızda</h2>
+    </div>
+    <div class="grid grid-cols-6 gap-4 reveal">
+      <div class="col-span-3 lg:col-span-2 img-zoom rounded-2xl overflow-hidden shadow-md"><img src="images/lifestyle-man.jpg" alt="Sabah rutini" class="w-full h-72 object-cover"></div>
+      <div class="col-span-3 lg:col-span-2 img-zoom rounded-2xl overflow-hidden shadow-md"><img src="images/lifestyle-gym.jpg" alt="Spor sonrası" class="w-full h-72 object-cover"></div>
+      <div class="col-span-6 lg:col-span-2 img-zoom rounded-2xl overflow-hidden shadow-md"><img src="images/lifestyle-cafe.jpg" alt="Arkadaşlarla" class="w-full h-72 object-cover"></div>
+      <div class="col-span-4 img-zoom rounded-2xl overflow-hidden shadow-md"><img src="images/lifestyle-breakfast.jpg" alt="Kahvaltı" class="w-full h-80 object-cover"></div>
+      <div class="col-span-2 img-zoom rounded-2xl overflow-hidden shadow-md relative">
+        <img src="images/texture-bg.jpg" alt="Doku" class="w-full h-80 object-cover">
+        <div class="absolute inset-0 bg-primary/60 flex flex-col items-center justify-center text-white">
+          <span class="material-symbols-outlined text-4xl mb-2">photo_library</span>
+          <p class="text-sm font-semibold">Tüm Görseller</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<section class="relative py-0 overflow-hidden">
+  <div class="grid grid-cols-1 lg:grid-cols-2">
+    <div class="relative h-[480px] lg:h-auto overflow-hidden group">
+      <img src="images/lifestyle-morning.jpg" alt="Rutin" class="absolute inset-0 w-full h-full object-cover transition-transform duration-[8000ms] group-hover:scale-105">
+      <div class="absolute inset-0 bg-black/20"></div>
+    </div>
+    <div class="relative py-24 px-10 lg:px-20 flex items-center" style="background:linear-gradient(135deg,#365641 0%,#4E6E58 50%,#2D4A36 100%)">
+      <div class="absolute top-0 right-0 w-[300px] h-[300px] rounded-full bg-sage-soft/10 blur-3xl pointer-events-none"></div>
+      <div class="absolute bottom-0 left-0 w-[200px] h-[200px] rounded-full bg-gold-accent/8 blur-3xl pointer-events-none"></div>
+      <div class="relative reveal">
+        <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md rounded-full px-4 py-1.5 mb-6">
+          <span class="material-symbols-outlined text-gold-accent text-sm">local_offer</span>
+          <span class="text-xs font-semibold text-white/90 uppercase tracking-wider">İlk Siparişe %10 İndirim</span>
+        </div>
+        <h2 class="font-display text-[28px] lg:text-[44px] font-bold tracking-tight text-white mb-5" style="letter-spacing:-1px">Sağlıklı kilonuza<br>kavuşmaya<br>bugün başlayın</h2>
+        <p class="text-[16px] text-white/65 mb-8 max-w-md leading-relaxed">Doğal bitkisel formüllerle farkı hissedin. Klinik olarak test edilmiş bileşenler, GMP sertifikalı üretim.</p>
+        <div class="flex flex-col sm:flex-row items-start gap-4">
+          <a href="#urunler" class="inline-flex items-center gap-2 rounded-full bg-white text-primary px-8 py-4 text-sm font-bold hover:bg-surface-low transition-all shadow-xl hover:shadow-2xl hover:-translate-y-0.5">
+            <span class="material-symbols-outlined text-lg">shopping_bag</span> Hemen Sipariş Ver
+          </a>
+          <a href="#icerikler" class="inline-flex items-center gap-2 rounded-full border-2 border-white/30 text-white px-7 py-[14px] text-sm font-semibold hover:bg-white/10 transition-all">
+            İçerikleri İncele
+          </a>
+        </div>
+        <div class="flex items-center gap-6 mt-10 pt-6 border-t border-white/15">
+          <div class="flex items-center gap-2"><span class="material-symbols-outlined text-sage-soft text-base">verified</span><span class="text-xs font-semibold text-white/70">GMP Sertifikalı</span></div>
+          <div class="flex items-center gap-2"><span class="material-symbols-outlined text-sage-soft text-base">local_shipping</span><span class="text-xs font-semibold text-white/70">Ücretsiz Kargo</span></div>
+          <div class="flex items-center gap-2"><span class="material-symbols-outlined text-sage-soft text-base">assignment_return</span><span class="text-xs font-semibold text-white/70">30 Gün İade</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="bg-surface-low py-24">
+  <div class="max-w-[1440px] mx-auto px-6 lg:px-20">
+    <div class="rounded-3xl overflow-hidden shadow-2xl relative reveal">
+      <div class="grid grid-cols-1 lg:grid-cols-2">
+        <div class="relative h-64 lg:h-auto overflow-hidden">
+          <img src="images/lifestyle-cafe.jpg" alt="Lifestyle" class="absolute inset-0 w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-r from-transparent to-black/20 lg:bg-none"></div>
+        </div>
+        <div class="bg-surface p-10 lg:p-14 relative">
+          <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-primary via-sage-soft to-gold-accent"></div>
+          <div class="inline-flex items-center gap-2 bg-primary/8 rounded-full px-3 py-1.5 mb-5">
+            <span class="material-symbols-outlined text-primary text-sm">mail</span>
+            <span class="text-[11px] font-semibold text-primary uppercase tracking-wider">Bülten</span>
+          </div>
+          <h2 class="font-display text-[24px] lg:text-[32px] font-bold tracking-tight mb-3">Yeniliklerden haberdar olun</h2>
+          <p class="text-[15px] text-on-surface-variant mb-7 leading-relaxed">Yeni formüller, kampanyalar ve sağlıklı yaşam ipuçları için bültenimize katılın.</p>
+          <form class="flex flex-col sm:flex-row items-center gap-3" onsubmit="return false">
+            <input type="email" placeholder="E-posta adresiniz" class="flex-1 w-full rounded-xl border border-outline-variant bg-surface-low text-on-surface placeholder:text-on-surface-variant/50 px-5 py-3.5 text-sm focus:ring-2 focus:ring-primary focus:border-primary transition-all">
+            <button type="submit" class="rounded-xl bg-primary text-on-primary px-7 py-3.5 text-sm font-semibold btn-primary shadow-md whitespace-nowrap">Abone Ol</button>
+          </form>
+          <p class="text-[11px] text-on-surface-variant mt-4 flex items-center gap-1"><span class="material-symbols-outlined text-xs">lock</span> Bilgileriniz gizli tutulur. İstediğiniz zaman abonelikten çıkabilirsiniz.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="bg-inverse-surface text-inverse-on-surface pt-20 pb-8 relative">
+  <div class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-sage-soft/40 to-transparent"></div>
+  <div class="max-w-[1440px] mx-auto px-6 lg:px-20">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-10 mb-14">
+      <div>
+        <div class="flex items-center gap-2.5 mb-5">
+          <span class="w-3.5 h-3.5 rounded-full bg-sage-soft"></span>
+          <span class="font-display text-[14px] font-bold tracking-[0.15em] uppercase">Daily Essentials</span>
+        </div>
+        <p class="text-sm text-inverse-on-surface/60 leading-relaxed mb-5">Doğal formüllerle sağlıklı kilo alma.</p>
+        <div class="flex gap-3">
+          <a href="#" class="w-9 h-9 rounded-full bg-white/8 flex items-center justify-center hover:bg-white/15 transition-colors"><span class="material-symbols-outlined text-base">language</span></a>
+          <a href="#" class="w-9 h-9 rounded-full bg-white/8 flex items-center justify-center hover:bg-white/15 transition-colors"><span class="material-symbols-outlined text-base">mail</span></a>
+          <a href="#" class="w-9 h-9 rounded-full bg-white/8 flex items-center justify-center hover:bg-white/15 transition-colors"><span class="material-symbols-outlined text-base">phone</span></a>
+        </div>
+      </div>
+      <div>
+        <h4 class="text-sm font-bold mb-5 text-inverse-on-surface/90">Formüller</h4>
+        <ul class="space-y-3">
+          <li><a href="#" class="text-sm text-inverse-on-surface/50 hover:text-inverse-on-surface transition-colors">Botanical Mass</a></li>
+          <li><a href="#" class="text-sm text-inverse-on-surface/50 hover:text-inverse-on-surface transition-colors">Golden Energy</a></li>
+          <li><a href="#" class="text-sm text-inverse-on-surface/50 hover:text-inverse-on-surface transition-colors">Active Recovery</a></li>
+          <li><a href="#" class="text-sm text-inverse-on-surface/50 hover:text-inverse-on-surface transition-colors">Night Restore</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-sm font-bold mb-5 text-inverse-on-surface/90">Bilgi</h4>
+        <ul class="space-y-3">
+          <li><a href="#" class="text-sm text-inverse-on-surface/50 hover:text-inverse-on-surface transition-colors">Hakkımızda</a></li>
+          <li><a href="#" class="text-sm text-inverse-on-surface/50 hover:text-inverse-on-surface transition-colors">İçerikler</a></li>
+          <li><a href="#" class="text-sm text-inverse-on-surface/50 hover:text-inverse-on-surface transition-colors">Blog</a></li>
+          <li><a href="#" class="text-sm text-inverse-on-surface/50 hover:text-inverse-on-surface transition-colors">SSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-sm font-bold mb-5 text-inverse-on-surface/90">Destek</h4>
+        <ul class="space-y-3">
+          <li><a href="#" class="text-sm text-inverse-on-surface/50 hover:text-inverse-on-surface transition-colors">İletişim</a></li>
+          <li><a href="#" class="text-sm text-inverse-on-surface/50 hover:text-inverse-on-surface transition-colors">Kargo ve Teslimat</a></li>
+          <li><a href="#" class="text-sm text-inverse-on-surface/50 hover:text-inverse-on-surface transition-colors">İade Politikası</a></li>
+          <li><a href="#" class="text-sm text-inverse-on-surface/50 hover:text-inverse-on-surface transition-colors">Gizlilik Sözleşmesi</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-white/10 pt-7 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-xs text-inverse-on-surface/40">&copy; 2024 Daily Essentials. Tüm hakları saklıdır.</p>
+      <div class="flex items-center gap-6">
+        <a href="#" class="text-xs text-inverse-on-surface/40 hover:text-inverse-on-surface/70 transition-colors">Kullanım Koşulları</a>
+        <a href="#" class="text-xs text-inverse-on-surface/40 hover:text-inverse-on-surface/70 transition-colors">Gizlilik</a>
+        <a href="#" class="text-xs text-inverse-on-surface/40 hover:text-inverse-on-surface/70 transition-colors">Çerez Politikası</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- CART DRAWER -->
+<div id="cart-overlay" class="fixed inset-0 bg-black/40 backdrop-blur-sm z-50 opacity-0 pointer-events-none transition-opacity duration-300" onclick="toggleCart()"></div>
+<aside id="cart-drawer" class="fixed top-0 right-0 h-full w-full max-w-[440px] bg-surface z-50 shadow-2xl translate-x-full transition-transform duration-300 ease-out flex flex-col">
+  <div class="flex items-center justify-between px-6 py-5 border-b border-outline-variant/50">
+    <div class="flex items-center gap-2">
+      <span class="material-symbols-outlined text-primary text-xl">shopping_bag</span>
+      <h3 class="font-display text-lg font-bold">Sepetiniz</h3>
+      <span id="cart-badge" class="ml-1 w-6 h-6 rounded-full bg-primary text-on-primary text-xs font-bold flex items-center justify-center">0</span>
+    </div>
+    <button onclick="toggleCart()" class="w-9 h-9 rounded-full hover:bg-surface-low flex items-center justify-center transition-colors">
+      <span class="material-symbols-outlined text-xl">close</span>
+    </button>
+  </div>
+  <div id="cart-items" class="flex-1 overflow-y-auto px-6 py-4">
+    <div id="cart-empty" class="flex flex-col items-center justify-center h-full text-center">
+      <span class="material-symbols-outlined text-6xl text-outline-variant/40 mb-4">shopping_bag</span>
+      <p class="font-display text-lg font-semibold text-on-surface-variant mb-2">Sepetiniz boş</p>
+      <p class="text-sm text-on-surface-variant/70 mb-6">Formüllerimize göz atın ve rutininize ekleyin.</p>
+      <button onclick="toggleCart()" class="rounded-full bg-primary text-on-primary px-6 py-2.5 text-sm font-semibold btn-primary">Alışverişe Başla</button>
+    </div>
+    <div id="cart-list" class="space-y-4 hidden"></div>
+  </div>
+  <div id="cart-footer" class="hidden border-t border-outline-variant/50 px-6 py-5 bg-surface-low/50">
+    <div class="space-y-2 mb-4">
+      <div class="flex justify-between text-sm"><span class="text-on-surface-variant">Ara Toplam</span><span id="cart-subtotal" class="font-semibold">₺0</span></div>
+      <div class="flex justify-between text-sm"><span class="text-on-surface-variant">Kargo</span><span id="cart-shipping" class="font-semibold text-primary">Ücretsiz</span></div>
+      <div class="flex justify-between text-base pt-2 border-t border-outline-variant/40"><span class="font-bold">Toplam</span><span id="cart-total" class="font-display text-xl font-bold">₺0</span></div>
+    </div>
+    <a href="siparis.html" class="w-full h-14 inline-flex items-center justify-center gap-2 rounded-xl bg-primary text-on-primary font-semibold text-sm btn-primary shadow-lg shadow-primary/20">
+      <span class="material-symbols-outlined text-lg">lock</span> Siparişi Tamamla
+    </a>
+    <p class="text-[11px] text-on-surface-variant text-center mt-3 flex items-center justify-center gap-1">
+      <span class="material-symbols-outlined text-xs">verified</span> Güvenli ödeme · SSL şifreli bağlantı
+    </p>
+  </div>
+</aside>
+
+<!-- TOAST -->
+<div id="toast" class="fixed bottom-6 right-6 z-[60] bg-inverse-surface text-inverse-on-surface rounded-2xl px-5 py-3.5 shadow-2xl flex items-center gap-3 translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
+  <span class="material-symbols-outlined text-sage-soft text-xl">check_circle</span>
+  <span id="toast-text" class="text-sm font-semibold">Ürün sepete eklendi</span>
+</div>
+
+<script>
+// Cart state (localStorage persistent)
+let cart = JSON.parse(localStorage.getItem('de_cart')||'[]');
+const products = {
+  'sage':{id:'sage',name:'Botanical Mass',variant:'Sage',price:849,img:'images/product-sage.jpg'},
+  'gold':{id:'gold',name:'Golden Energy',variant:'Gold',price:899,img:'images/product-gold.jpg'},
+  'terracotta':{id:'terracotta',name:'Active Recovery',variant:'Terracotta',price:949,img:'images/product-terracotta.jpg'},
+  'charcoal':{id:'charcoal',name:'Night Restore',variant:'Charcoal',price:899,img:'images/product-charcoal.jpg'},
+};
+
+function saveCart(){localStorage.setItem('de_cart',JSON.stringify(cart))}
+function totalItems(){return cart.reduce((s,i)=>s+i.qty,0)}
+function totalPrice(){return cart.reduce((s,i)=>s+i.price*i.qty,0)}
+
+function updateCartUI(){
+  const count=totalItems();
+  document.querySelectorAll('#bag-count').forEach(el=>el.textContent=count);
+  document.getElementById('cart-badge').textContent=count;
+  const empty=document.getElementById('cart-empty');
+  const list=document.getElementById('cart-list');
+  const footer=document.getElementById('cart-footer');
+  if(count===0){empty.classList.remove('hidden');list.classList.add('hidden');footer.classList.add('hidden');return}
+  empty.classList.add('hidden');list.classList.remove('hidden');footer.classList.remove('hidden');
+  list.innerHTML=cart.map((item,i)=>`
+    <div class="flex gap-4 items-start bg-surface-low/80 rounded-2xl p-4 border border-outline-variant/40">
+      <img src="${item.img}" alt="${item.name}" class="w-20 h-20 rounded-xl object-contain bg-surface p-2 shrink-0">
+      <div class="flex-1 min-w-0">
+        <p class="font-display text-sm font-bold truncate">${item.name}</p>
+        <p class="text-xs text-on-surface-variant">${item.variant}</p>
+        <p class="font-display text-base font-bold mt-1">₺${item.price.toLocaleString('tr-TR')}</p>
+        <div class="flex items-center gap-2 mt-2">
+          <button onclick="cartQty(${i},-1)" class="w-7 h-7 rounded-lg border border-outline-variant flex items-center justify-center hover:bg-surface-container transition-colors"><span class="material-symbols-outlined text-sm">remove</span></button>
+          <span class="text-sm font-semibold w-6 text-center">${item.qty}</span>
+          <button onclick="cartQty(${i},1)" class="w-7 h-7 rounded-lg border border-outline-variant flex items-center justify-center hover:bg-surface-container transition-colors"><span class="material-symbols-outlined text-sm">add</span></button>
+          <button onclick="cartRemove(${i})" class="ml-auto w-7 h-7 rounded-lg hover:bg-red-50 flex items-center justify-center transition-colors group"><span class="material-symbols-outlined text-sm text-on-surface-variant group-hover:text-red-500">delete</span></button>
+        </div>
+      </div>
+    </div>
+  `).join('');
+  const sub=totalPrice();
+  document.getElementById('cart-subtotal').textContent='₺'+sub.toLocaleString('tr-TR');
+  document.getElementById('cart-shipping').textContent=sub>=500?'Ücretsiz':'₺49';
+  document.getElementById('cart-total').textContent='₺'+(sub>=500?sub:sub+49).toLocaleString('tr-TR');
+}
+
+function addToCart(id){
+  const p=products[id];if(!p)return;
+  const existing=cart.find(i=>i.id===id);
+  if(existing){existing.qty++}else{cart.push({...p,qty:1})}
+  saveCart();updateCartUI();toggleCart(true);showToast(p.name+' sepete eklendi');
+}
+
+function cartQty(i,d){cart[i].qty+=d;if(cart[i].qty<1)cart.splice(i,1);saveCart();updateCartUI()}
+function cartRemove(i){cart.splice(i,1);saveCart();updateCartUI()}
+
+function toggleCart(forceOpen){
+  const drawer=document.getElementById('cart-drawer');
+  const overlay=document.getElementById('cart-overlay');
+  const isOpen=!drawer.classList.contains('translate-x-full');
+  if(forceOpen&&isOpen)return;
+  if(forceOpen||!isOpen){drawer.classList.remove('translate-x-full');overlay.classList.remove('opacity-0','pointer-events-none');document.body.style.overflow='hidden'}
+  else{drawer.classList.add('translate-x-full');overlay.classList.add('opacity-0','pointer-events-none');document.body.style.overflow=''}
+}
+
+function showToast(text){
+  const t=document.getElementById('toast');document.getElementById('toast-text').textContent=text;
+  t.classList.remove('translate-y-20','opacity-0');setTimeout(()=>t.classList.add('translate-y-20','opacity-0'),2500);
+}
+
+// Init
+updateCartUI();
+
+// Scroll progress
+window.addEventListener('scroll',()=>{const s=document.documentElement,p=(s.scrollTop/(s.scrollHeight-s.clientHeight))*100;document.getElementById('scroll-progress').style.width=p+'%'});
+
+// Scroll reveal
+const observer=new IntersectionObserver((entries)=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}})},{threshold:0.1,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+
+</body></html>
